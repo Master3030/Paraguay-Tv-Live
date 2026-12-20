@@ -40,7 +40,7 @@
       "id": "popu",
       "nombre": "POPU TV",
       "categoria": "Variedades",
-      "url": "https://d3epa8orr2qy3m.cloudfront.net/ts:abr.m3u8",
+      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
       "logo": "https://www.hoy.com.py/assets/img/logos/popu-tv.png"
     },
     {
